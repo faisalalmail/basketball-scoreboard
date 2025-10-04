@@ -1,0 +1,67 @@
+@font-face{
+    font-family: 'scoreFont'; /* Give your font a unique name */
+    src: url('CursedTimerUlil-Aznm.ttf'); /* Path to your font file */
+}
+
+body {
+    margin: 0;
+    background: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.score{
+    background: black;
+    color: #F94F6D;
+    font-family: 'scoreFont';
+    font-size: 8rem;
+    padding: 1.5rem 3rem;
+    border-radius: 1rem;
+    width: 155px;
+    height: 120px;
+    text-align: center;
+}
+
+h3{
+    color:white;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    justify-self: center;
+}
+
+.scoreButtonsRow{
+    display: flex;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    justify-self: center;
+}
+
+.addScore{
+    color: #9AABD8;
+    font-family: 'scoreFont';
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    padding: 0.5rem;
+    height: 45px;
+    width: 45px;
+    font-size: 2rem;
+    text-align: center;
+    
+}
+
+.reset-btn{
+    margin: auto;
+    align-self: center;
+    color: white;
+    background: green;
+    display: flex;
+    width: fit-content;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    text-transform: uppercase;
+}

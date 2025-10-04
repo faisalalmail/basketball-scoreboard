@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <div class="score" id="h-score">
+                    0
+                </div>
+                <div class="scoreButtonsRow">
+             <div class="addScore" onclick="addScore(1,'h')">+1</div>
+             <div class="addScore" onclick="addScore(2,'h')">+2</div>  
+             <div class="addScore" onclick="addScore(3,'h')">+3</div>         
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                <div class="score" id="g-score">
+                    0
+                </div>
+                <div class="scoreButtonsRow">
+             <div class="addScore" onclick="addScore(1,'g')">+1</div>
+             <div class="addScore" onclick="addScore(2,'g')">+2</div>  
+             <div class="addScore" onclick="addScore(3,'g')">+3</div>         
+                </div>
+            </div>
+            
+        </div>
+        <div class="reset-btn" onclick="reset()">reset</div>
+        <script src="index.js"></script>
+    </body>
+</html>
